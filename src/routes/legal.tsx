@@ -10,10 +10,10 @@ export const Route = createFileRoute("/legal")({
   }),
   head: () => ({
     meta: [
-      { title: "Legal & Policies - VGA Technologies ltd" },
+      { title: "Legal & Policies - Visa Guard Africa Technologies Limited" },
       {
         name: "description",
-        content: "Terms, privacy, and platform policies for VGA Technologies ltd.",
+        content: "Terms, privacy, and platform policies for Visa Guard Africa Technologies Limited.",
       },
     ],
   }),
@@ -33,7 +33,7 @@ function LegalPage() {
             Our <span className="italic-serif text-primary">Terms</span> & Policies
           </h1>
           <p className="mt-2 max-w-xl text-[.7rem] sm:text-xs md:text-sm text-muted-foreground">
-            Everything governing how travelers and agents use VGA Technologies ltd, in one place.
+            Everything governing how travellers and agents use Visa Guard Africa, in one place.
           </p>
         </div>
       </section>

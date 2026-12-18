@@ -6,17 +6,11 @@ import {
   ShieldCheck,
   Shield,
   Lock,
-  Wallet,
-  FileCheck,
   AlertTriangle,
-  ChevronDown,
   ChevronLeft,
   ChevronRight,
-  Star,
-  ArrowRight,
   Download,
   Users,
-  BadgeCheck,
   UserCheck,
   MapPin,
   CircleCheckBig,
@@ -29,9 +23,6 @@ import handShake from "@/assets/handshake.png";
 import verified from "@/assets/verified.png";
 import PlaneAir from "@/assets/PlaneAir.png";
 import worldMap from "@/assets/worldMap.png";
-import agent1 from "@/assets/agent1.jpg";
-import agent2 from "@/assets/agent2.jpg";
-import agent3 from "@/assets/agent3.jpg";
 import singlePhone from "@/assets/singlePhone.png";
 import WaitListPromo from "@/components/WaitListPromo";
 import Pill from "@/components/Pill";
@@ -44,119 +35,115 @@ const trustFeatures = [
   {
     icon: UserCheck,
     title: "Verified Agents",
-    desc: "Every Visa Agent is reviewd and verified before operating on the platform.",
+    desc: "Every visa agent is reviewed and verified before operating on the platform.",
+    tag: "Identity Checks",
+    tag1: "Credential Checks",
   },
   {
     icon: Lock,
-    title: "Escrow Protection",
-    desc: "Payments Remain protected until agreed milestones are completed",
-    tag: "Secure Funding",
-    tag1: "Escrow Protection",
+    title: "Milestone-Based Split Payments",
+    desc: "Our payment infrastructure supports agreed service milestones and split-payment arrangements, helping travellers and independent professionals follow a clear payment schedule throughout their engagement.",
+    tag: "Agreed Service Milestones",
   },
   {
     icon: Shield,
-    title: "Secure Transaction",
+    title: "Secure Transactions",
     desc: "All payments and sensitive information are securely processed and protected.",
     tag: "Verified Payment Gateway",
-    tag1: "Secure Funding",
   },
   {
     icon: ShieldCheck,
     title: "NDPA Compliance",
     desc: "Your personal data is handled according to NDPA compliance standards.",
     tag: "Data Protected",
-    tag1: "NDPA Complaince",
+    tag1: "NDPA Compliance",
   },
   {
     icon: MapPin,
-    title: "Real Time Tracking",
-    desc: "Track Visa progress, milestone, and updates directly within the App.",
+    title: "Real-Time Tracking",
+    desc: "Track visa progress, milestones and updates directly within the app.",
     tag: "Real-Time Tracking",
     tag1: "Visa Progress",
   },
   {
     icon: AlertTriangle,
     title: "Scam Detection",
-    desc: "Every featurw is designed to improve transparency, accountability and traveler safety",
+    desc: "Every feature is designed to improve transparency, accountability and traveller safety.",
     tag: "Safety First",
-  },
-];
-
-const agents = [
-  {
-    name: "Sarah Johnson",
-    role: "UK · Schengen Specialist",
-    price: "₦150,000",
-    img: agent1,
-    rating: 4.9,
-    cases: "150+",
-    tags: ["Student Visa", "Relocation", "Schengen Visa"],
-    desc: "Professional guidance for Tier 4 student visa applications, document preparation, and embassy appointment support.",
-  },
-  {
-    name: "Jennifer Shann",
-    role: "Canada · Study Visa",
-    price: "₦150,000",
-    img: agent2,
-    rating: 4.9,
-    cases: "150+",
-    tags: ["Student Visa", "Relocation", "Schengen Visa"],
-    desc: "Professional guidance for Tier 4 student visa applications, document preparation, and embassy appointment support.",
-  },
-
-  {
-    name: "Sarah Johnson",
-    role: "UK · Schengen Specialist",
-    price: "₦150,000",
-    img: agent1,
-    rating: 4.9,
-    cases: "150+",
-    tags: ["Student Visa", "Relocation", "Schengen Visa"],
-    desc: "Professional guidance for Tier 4 student visa applications, document preparation, and embassy appointment support.",
   },
 ];
 
 const faqs = [
   {
-    q: "What is VGA Technologies LTD?",
-    a: "VGA Technologies LTD is a trusted travel protection platform that connects African travelers with verified visa professionals. Our mission is to help reduce visa scams by providing agent verification, secure escrow protection for agent service fees, transparent application tracking, verified embassy resources, and secure in-app communication throughout the visa journey.",
+    q: "What is Visa Guard Africa?",
+    a: "Visa Guard Africa is operated by Visa Guard Africa Technologies Limited. Our platform connects African travellers with verified independent visa professionals. We help reduce visa scams through professional verification, milestone-based payment administration, transparent application tracking, verified embassy resources and secure in-app communication. We do not issue visas, process visa applications or guarantee visa approvals.",
   },
   {
-    q: "How does VGA Technologies LTD work?",
-    a: "Simply create an account, complete your identity verification, browse verified visa professionals, and choose the service that best fits your travel needs. Once your documents have been reviewed and your application is ready, you can securely pay the agent's service fee through escrow while official government visa fees are paid directly through verified embassy or immigration portals.",
+    q: "How does Visa Guard Africa work?",
+    a: "Create an account, complete your identity verification and connect with an independent visa professional. Before any payment begins, you and the professional agree on the service scope, professional service fee and payment milestones. You then fund each milestone through the platform. Official government visa fees are separate and are paid directly through verified embassy or immigration portals.",
   },
   {
-    q: "Why should I trust the agents on VGA Technologies LTD?",
-    a: "Every visa professional on our platform goes through a comprehensive verification process before offering services. We verify their identity, business information, and other required documentation to help travelers connect with trusted professionals. Our transparent review system and secure communication tools further promote accountability throughout the process.",
+    q: "How are professionals verified?",
+    a: "Every visa professional goes through a verification process before offering services on the platform. We check their identity, business information and other required documentation. Verification helps travellers make informed choices, but it is not a guarantee of a professional's performance or of any visa outcome.",
   },
   {
-    q: "How does the escrow payment system work?",
-    a: "VGA Technologies LTD protects the agent's service fee using a secure escrow system. Your payment is safely held until agreed service milestones have been completed and verified. This helps protect both travelers and verified agents while promoting fairness and transparency. Official government visa fees are not held in escrow-they are paid directly by the traveler through authorized government or embassy websites.",
+    q: "How does Visa Guard Africa's milestone-based payment process work?",
+    a: "Visa Guard Africa supports milestone-based payment arrangements between travellers and independent visa professionals. Both parties agree on the service scope, professional service fee and payment milestones before the engagement begins. The traveller pays the applicable milestone amount, including VGA's 7.5% platform commission calculated on top of the professional's agreed fee. Once the applicable service milestone is completed, verified and approved in accordance with the platform's process, the corresponding payment is processed through the integrated payment arrangement.",
+  },
+  {
+    q: "Who decides how many milestones a service has?",
+    a: "The professional proposes the number of milestones based on the nature, complexity and expected duration of the service. This may be two, three, four or more. You review the proposed milestones and must agree to them before proceeding. Each milestone then follows the same process: it is funded, and the professional becomes eligible for payment when the corresponding work has been completed, verified and approved.",
+  },
+  {
+    q: "How is Visa Guard Africa's platform commission calculated?",
+    a: "Visa Guard Africa charges a 7.5% platform commission on top of the professional's agreed service fee. For example, if the professional's agreed service fee is ₦100,000, VGA's commission is ₦7,500, making the total payable amount ₦107,500. The professional remains entitled to the full agreed service fee of ₦100,000. Where the fee is divided into milestones, the commission is allocated proportionally across them, so the total never exceeds 7.5% of the agreed fee. It is not charged on embassy fees, government charges, tuition fees or other third-party expenses.",
+  },
+  {
+    q: "What is the difference between the Clients Trust Account and the VGA business account?",
+    a: "The Clients Trust Account is designated for processing and administering client payments under the platform's agreed milestone-based payment and refund arrangements. The VGA business account is designated for receiving the company's platform commission and other legitimate company revenue. Client service funds and refundable client balances are accounted for separately from VGA's company earnings.",
+  },
+  {
+    q: "What happens if I have a dispute with my visa professional?",
+    a: "You can report a disagreement, suspected fraudulent document, false representation, broken promise or failure to deliver an agreed service. VGA can suspend payment of the disputed amount while it investigates, considering evidence from both the traveller and the professional. Milestones that were properly delivered and approved are not automatically cancelled because another milestone is disputed. The purpose is to protect both travellers and legitimate professionals fairly.",
+  },
+  {
+    q: "Do I get a refund if my visa is refused?",
+    a: "Not automatically. Visa decisions are made by embassies and the relevant authorities, and a refusal does not by itself mean the professional failed to deliver. A professional remains entitled to the fees earned for milestones that were properly completed, verified and approved. Where there is evidence of forged documents, misrepresentation, false promises, misconduct or failure to deliver, VGA will investigate and apply the appropriate contractual remedies. Any uncompleted or unearned service amount is assessed under the agreed refund conditions.",
+  },
+  {
+    q: "How are refunds processed?",
+    a: "Refunds follow a documented process. Where an investigation finds that a refund is justified and it is approved, it is processed through the original payment route used by the traveller, subject to the payment provider's procedures. The amount depends on the circumstances, completed milestones, unearned service amounts, the applicable agreement and the investigation findings.",
+  },
+  {
+    q: "Can a professional change the bank account that receives payments?",
+    a: "Not on their own. Professionals receive eligible payments only through the bank account registered and verified during onboarding. To change it, they must submit a formal request to VGA explaining the reason. The company reviews and investigates the request before approving any change.",
   },
   {
     q: "Can I track my visa application progress?",
     a: "Yes. Your dashboard provides real-time updates throughout your visa journey, including document submissions, completed milestones, agent activities, important notifications, appointment reminders, and application status updates so you always know what comes next.",
   },
   {
-    q: "Does VGA Technologies LTD process visa applications?",
-    a: "No. VGA Technologies LTD is not a visa processing agency or embassy. We provide a trusted platform that connects travelers with verified visa professionals, protects service payments through escrow, and offers tools that improve transparency and reduce the risk of fraud throughout the application process.",
+    q: "Does Visa Guard Africa process visa applications?",
+    a: "No. Visa Guard Africa is not a visa processing agency or embassy. We connect travellers with verified independent visa professionals, who remain responsible for delivering the services they agree to provide. We do not issue visas or guarantee visa approvals.",
   },
   {
     q: "How are official visa fees paid?",
-    a: "Official government or embassy visa fees are paid directly by the traveler through verified government or embassy portals. VGA Technologies LTD provides access to trusted links to help travelers avoid fraudulent websites while ensuring payments are made directly to the appropriate government authority.",
+    a: "Official government or embassy visa fees are paid directly by the traveller through verified government or embassy portals. Visa Guard Africa provides access to trusted links to help travellers avoid fraudulent websites and pay the appropriate government authority directly.",
   },
   {
     q: "Is my personal information secure?",
-    a: "Yes. Protecting your information is one of our highest priorities. VGA Technologies LTD uses industry-standard security measures, encrypted data transmission, secure authentication, and privacy practices designed to safeguard your personal information and application documents throughout your journey.",
+    a: "Protecting your information is one of our highest priorities. Visa Guard Africa uses industry-standard security measures, encrypted data transmission, secure authentication, and privacy practices designed to safeguard your personal information and application documents throughout your journey.",
   },
   {
     q: "Can I communicate with my visa professional on the platform?",
-    a: "Yes. Travelers and verified visa professionals can communicate securely through the in-app messaging system, allowing conversations, document requests, and application updates to remain organized and accessible in one place.",
+    a: "Yes. Travellers and verified visa professionals can communicate securely through the in-app messaging system, allowing conversations, document requests, and application updates to remain organized and accessible in one place.",
   },
-  {
-    q: "What happens if I have a dispute with my visa professional?",
-    a: "If a dispute arises, VGA Technologies LTD provides a structured resolution process. Because the agent's service fee is protected through escrow, payments are released only according to agreed service milestones, helping ensure fairness, accountability, and transparency for both travelers and verified professionals.",
-  },
+];
+
+const feeExample = [
+  ["Professional's agreed service fee", "₦100,000"],
+  ["VGA's 7.5% platform commission", "₦7,500"],
+  ["Total payable by traveller", "₦107,500"],
 ];
 
 function chunk<T>(items: T[], size: number): T[][] {
@@ -170,7 +157,6 @@ function chunk<T>(items: T[], size: number): T[][] {
 
 function HomePage() {
   const [download, setDownload] = useState(false);
-  const [activeAgent, setActiveAgent] = useState(0);
 
   // Trust grid carousel state
   const [activeTrust, setActiveTrust] = useState(0);
@@ -233,13 +219,6 @@ function HomePage() {
     startTrustAutoplay();
   };
 
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveAgent((prev) => (prev + 1) % agents.length);
-    }, 3000);
-    return () => clearInterval(timer);
-  }, []);
-
   return (
     <PageLayout>
       {/* HERO */}
@@ -248,15 +227,15 @@ function HomePage() {
           <div className="space-y-3 sm:space-y-5">
             <Pill text="Protecting Africans From Visa Scams" />
             <h1 className="text-4xl tracking-tight text-balance sm:text-6xl font-bold leading-[1.15] sm:leading-[1.05] text-foreground md:text-7xl md:leading-[1.01] mx-auto max-w-88 sm:max-w-none">
-              Protecting <span className="italic-serif text-primary">African Travelers</span>{" "}
+              Protecting <span className="italic-serif text-primary">African Travellers</span>{" "}
               Through <span className="italic-serif text-primary">Trust</span>,{" "}
               <span className="italic-serif text-primary">Security</span>, and{" "}
               <span className="italic-serif text-primary">Transparency</span>.
             </h1>
             <p className="max-w-xl text-[.7rem] sm:text-sm md:text-sm text-muted-foreground">
-              Visa Guard Africa connects travelers with verified visa professionals, secure escrow
-              payments, and trusted embassy resources helping you verify before you pay and apply
-              with confidence.
+              Visa Guard Africa connects travellers with verified independent visa professionals,
+              milestone-based split payments, and trusted embassy resources, helping you verify
+              before you pay and apply with confidence.
             </p>
             <WaitListPromo />
             <div className="flex flex-wrap items-center gap-3">
@@ -298,7 +277,7 @@ function HomePage() {
                 >
                   <span>Verification</span>
                   <span className="text-primary-foreground/40">·</span>
-                  <span>Escrow Protection</span>
+                  <span>Milestone-Based Split Payments</span>
                   <span className="text-primary-foreground/40">·</span>
                   <span>Transparent Tracking</span>
                   <span className="text-primary-foreground/40">·</span>
@@ -306,7 +285,7 @@ function HomePage() {
                   <span className="text-primary-foreground/40">·</span>
                   <span>Verification</span>
                   <span className="text-primary-foreground/40">·</span>
-                  <span>Escrow Protection</span>
+                  <span>Milestone-Based Split Payments</span>
                   <span className="text-primary-foreground/40">·</span>
                   <span>Transparent Tracking</span>
                   <span className="text-primary-foreground/40">·</span>
@@ -314,7 +293,7 @@ function HomePage() {
                   <span className="text-primary-foreground/40">·</span>
                   <span>Verification</span>
                   <span className="text-primary-foreground/40">·</span>
-                  <span>Escrow Protection</span>
+                  <span>Milestone-Based Split Payments</span>
                   <span className="text-primary-foreground/40">·</span>
                   <span>Transparent Tracking</span>
                   <span className="text-primary-foreground/40">·</span>
@@ -322,7 +301,7 @@ function HomePage() {
                   <span className="text-primary-foreground/40">·</span>
                   <span>Verification</span>
                   <span className="text-primary-foreground/40">·</span>
-                  <span>Escrow Protection</span>
+                  <span>Milestone-Based Split Payments</span>
                   <span className="text-primary-foreground/40">·</span>
                   <span>Transparent Tracking</span>
                   <span className="text-primary-foreground/40">·</span>
@@ -338,14 +317,14 @@ function HomePage() {
       <section className="md:py-20 py-5">
         <div className="mx-auto max-w-7xl sm:px-6 px-2">
           <div className="text-center mt-4">
-            <Pill text="Secure Visa Processing" />
+            <Pill text="Safer Visa Support" />
             <h2 className="text-3xl tracking-tight sm:text-3xl mt-3 font-extrabold md:text-4xl">
               Travel <span className="italic-serif text-primary font-semibold">Smarter</span> Travel{" "}
               <span className="italic-serif font-semibold text-primary">Protected.</span>
             </h2>
             <p className="sm:mt-4 text-muted-foreground text-[.7rem] sm:text-sm md:text-sm sm:px-0 px-6">
               From Verified Visa Support To Secure Travel Guidance, <br /> Visa Guard Africa Helps
-              Traveler Move Forward With Greater Confidence & Protection.
+              Travellers Move Forward With Greater Confidence & Protection.
             </p>
           </div>
           <div className="mt-5 sm:mt-12 grid gap-5 md:grid-cols-4 md:grid-rows-2">
@@ -364,7 +343,7 @@ function HomePage() {
                 </h3>
                 <p className="mt-2 text-sm md:text-sm text-white/80">
                   From Verified Visa Support To Secure Travel Guidance, Visa Guard Africa Helps
-                  Travelers Move Forward With Greater Confidence & Protection.
+                  Travellers Move Forward With Greater Confidence & Protection.
                 </p>
               </div>
             </div>
@@ -383,7 +362,7 @@ function HomePage() {
                   Trusted Platform
                 </h3>
                 <p className="mt-1 text-sm md:text-sm text-white/80">
-                  Built Around Transparency, Accountability, And Traveler Protection.
+                  Built Around Transparency, Accountability, And Traveller Protection.
                 </p>
               </div>
             </div>
@@ -438,8 +417,8 @@ function HomePage() {
               <span className="italic-serif text-primary">Protection</span>
             </h2>
             <p className="sm:mt-3 text-[.7rem] sm:text-sm md:text-sm mx-auto max-w-md text-muted-foreground capitalize">
-              Visa Guard Africa combines verification, escrow protection, and transparent tracking
-              to create a safer visa experience for Africans.
+              Visa Guard Africa combines verification, milestone-based split payments, and
+              transparent tracking to create a safer visa experience for Africans.
             </p>
           </div>
 
@@ -476,7 +455,7 @@ function HomePage() {
                           key={f.title}
                           className="relative flex h-full min-h-54 flex-col rounded-2xl border border-border bg-background p-6 shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-primary/10 hover:shadow-sm"
                         >
-                          <TrustCard f={f} agent1={agent1} agent2={agent2} agent3={agent3} />
+                          <TrustCard f={f} />
                         </div>
                       ))}
                     </div>
@@ -525,6 +504,19 @@ function HomePage() {
               ))}
             </div>
           )}
+
+          <div className="mx-auto mt-10 max-w-3xl text-center">
+            <h3 className="text-xl font-bold tracking-tight text-balance md:text-2xl">
+              Milestone-Based Payment Administration
+            </h3>
+            <p className="mt-3 text-[.7rem] leading-relaxed text-muted-foreground sm:text-sm">
+              Visa Guard Africa facilitates milestone-based payment arrangements between travellers
+              and verified independent visa professionals. Travellers and professionals agree on the
+              service scope, professional fee and payment milestones before payments begin. Payments
+              are processed through our integrated payment infrastructure in line with the agreed
+              milestones and applicable completion and approval procedures.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -536,16 +528,19 @@ function HomePage() {
               How It <span className="italic-serif text-primary">Works</span>
             </h2>
             <p className="text-[.7rem] sm:mt-3 sm:text-sm md:text-sm text-muted-foreground capitalize">
-              A simple, transparent, and secure process designed to protect travelers from visa
+              A simple, transparent, and secure process designed to protect travellers from visa
               fraud.
             </p>
             <ol className="mt-8 space-y-5">
               {[
-                ["Find Verified Agent", "Browse vetted experts who match your visa goal."],
-                ["Fund Through Escrow", "Pay safely - funds release only on milestone completion."],
-                ["Process Approval And Tracking", "Watch real-time progress on your application."],
-                ["Visa & Trip Done", "Travel with peace of mind, fully supported."],
-                ["Complete Your Journey", "We stay with you through arrival and beyond."],
+                ["Find a Verified Agent", "Connect with a vetted professional who matches your visa goal."],
+                [
+                  "Pay Through Agreed Service Milestones",
+                  "Agree on the service fee and milestones with your selected independent professional. Fund each agreed milestone, and the corresponding payment is processed through our integrated payment arrangement when the applicable service milestone has been completed, verified and approved.",
+                ],
+                ["Track Your Progress", "Follow real-time progress on your application."],
+                ["Receive Your Visa Decision", "The embassy or relevant authority makes the final decision."],
+                ["Continue Your Journey", "Access trusted embassy and airline resources for your trip."],
               ].map(([t, d], i) => (
                 <li key={t} className="flex gap-4 items-center">
                   <span className="grid sm:h-9 sm:w-9 h-7 w-7 shrink-0 place-items-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
@@ -567,47 +562,29 @@ function HomePage() {
                 Verified, Trusted, Secured.
               </h3>
               <p className="mt-2 text-sm text-white/80">
-                Visa Guard Africa uses a secure escrow system to hold funds safely until both
-                parties meet agreed conditions? This helps prevent fraud and ensures transparency in
-                every transaction.
+                Travellers and independent professionals agree on the service scope, fee and
+                milestones before any payment begins, so both sides know what to expect.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* AGENTS */}
+      {/* PROFESSIONAL DIRECTORY */}
       <section className="bg-accent/40 md:py-20 py-5">
         <div className="mx-auto max-w-7xl px-6 text-center sm:text-start">
-          {/* <Pill text="Verified Marketplace" /> */}
           <h2 className="mt-5 text-2xl tracking-tight text-balance sm:text-3xl font-extrabold md:text-4xl">
-            Explore <span className="italic-serif text-primary">Trusted & Verified</span> <br />
-            Visa Services And Agents.
+            Our <span className="italic-serif text-primary">Verified</span> Professional Directory
           </h2>
-          <p className="sm:mt-3 mt-2 text-[.7rem] sm:text-sm md:text-sm max-w-md text-muted-foreground">
-            Connect With Verified Visa Professionals Offering Secure, Transparent, And
-            Escrow-Protected Immigration Support Across Multiple Countries.
-          </p>
-
-          {/* Desktop Grid */}
-          <div className="mt-10 hidden gap-5 md:grid md:grid-cols-3">
-            {agents.map((a) => (
-              <AgentCard key={a.name} agent={a} />
-            ))}
-          </div>
-
-          {/* Mobile Fade Carousel */}
-          <div className="relative mt-5 md:hidden">
-            {agents.map((a, i) => (
-              <div
-                key={a.name}
-                className={`transition-opacity duration-700 ${
-                  i === activeAgent ? "relative opacity-100" : "absolute inset-0 opacity-0"
-                }`}
-              >
-                <AgentCard agent={a} />
-              </div>
-            ))}
+          <div className="mt-6 flex flex-col items-center gap-4 rounded-2xl border border-border bg-background p-6 sm:flex-row sm:p-8">
+            <div className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-primary/90 text-white">
+              <UserCheck className="h-6 w-6" />
+            </div>
+            <p className="text-sm leading-relaxed text-muted-foreground md:text-base">
+              We are currently onboarding and verifying credible visa and travel-support
+              professionals. Our professional directory will be updated as qualified professionals
+              complete our verification process.
+            </p>
           </div>
           <Link to="/process">
             <button className="mt-8 rounded-lg bg-primary px-6 py-3 text-xs md:text-sm w-full md:w-fit font-semibold text-primary-foreground hover:bg-primary/90">
@@ -621,14 +598,39 @@ function HomePage() {
       <section className="md:pt-20 pt-20 md:bg-accent/50 mx-5 md:mx-0">
         <div className="mx-auto grid max-w-7xl items-center gap-10 rounded-3xl bg-accent/50 md:bg-transparent pt-10 px-6 md:grid-cols-2 md:pt-16 justify-center text-center md:text-start">
           <div>
-            <h2 className="text-2xl sm:text-3xl tracking-tight text-balance font-extrabold md:text-6xl">
-              Your Payments Stay <span className="italic-serif text-primary">Secured</span> &{" "}
-              <span className="italic-serif text-primary">Protected</span>
+            <h2 className="text-2xl sm:text-3xl tracking-tight text-balance font-extrabold md:text-5xl">
+              Your Payments Follow{" "}
+              <span className="italic-serif text-primary">Agreed Service Milestones</span>
             </h2>
             <p className="md:mt-3 text-[.7rem] sm:text-xs md:text-sm leading-relaxed text-balance text-muted-foreground">
-              Our escrow protection system helps create a transparent payment process by securely
-              holding your funds until verified milestones are completed, protecting both travelers
-              and trusted agents.
+              Before payment begins, travellers and independent professionals agree on the services
+              to be delivered, the professional service fee and the payment milestones. VGA's 7.5%
+              platform commission is calculated separately on top of the agreed professional service
+              fee. Payments are processed through the platform's integrated payment arrangement in
+              accordance with the applicable milestone completion and approval procedures.
+            </p>
+            <dl className="mt-5 divide-y divide-border rounded-xl border border-border bg-background px-4 text-start text-xs sm:text-sm">
+              {feeExample.map(([label, amount], i) => (
+                <div
+                  key={label}
+                  className={`flex items-center justify-between gap-4 py-3 ${
+                    i === feeExample.length - 1 ? "font-bold text-primary" : "text-foreground"
+                  }`}
+                >
+                  <dt>{label}</dt>
+                  <dd className="shrink-0 font-semibold">{amount}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-2 text-start text-[.7rem] text-muted-foreground sm:text-xs">
+              Example only. The professional receives the full ₦100,000.{" "}
+              <Link
+                to="/legal"
+                search={{ tab: "payment-protection" }}
+                className="font-semibold text-primary underline underline-offset-2"
+              >
+                Read how payments, disputes and refunds work
+              </Link>
             </p>
             <button
               onClick={() => setDownload(true)}
@@ -649,7 +651,7 @@ function HomePage() {
             Frequently Asked Questions
           </h2>
           <p className="sm:mt-4 text-[.7rem] text-balance mt-2 sm:text-sm md:text-sm text-center text-muted-foreground">
-            Browse Most Frequent questions From Travelers & Agents Using The Visa Guard
+            Browse the Most Frequent Questions From Travellers & Agents Using the Visa Guard
             Application
           </p>
           <div className="mt-3 sm:mt-10 space-y-3">
@@ -667,7 +669,7 @@ function HomePage() {
             Start Your Visa Journey Safely
           </h2>
           <p className="mt-3 mb-1 text-[.7rem] sm:text-xs md:text-sm text-white/70">
-            Find verified visa professionals and process applications with greater confidence.
+            Find verified visa professionals and manage your applications with greater confidence.
           </p>
           <WaitListPromo centered />
           <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -716,17 +718,7 @@ function FaqItem({ q, a, defaultOpen }: { q: string; a: string; defaultOpen?: bo
   );
 }
 
-function TrustCard({
-  f,
-  agent1,
-  agent2,
-  agent3,
-}: {
-  f: (typeof trustFeatures)[0];
-  agent1: string;
-  agent2: string;
-  agent3: string;
-}) {
+function TrustCard({ f }: { f: (typeof trustFeatures)[0] }) {
   return (
     <div className="flex h-full flex-col">
       <div className="grid h-10 w-10 place-items-center rounded-lg bg-primary/90 text-white">
@@ -735,86 +727,15 @@ function TrustCard({
       <h3 className="mt-4 text-lg font-bold">{f.title}</h3>
       <p className="mt-1.5 text-sm text-muted-foreground">{f.desc}</p>
 
-      {f.tag ? (
-        <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
+      <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
+        <span className="flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-[.65rem] font-medium text-primary md:text-xs">
+          <CircleCheckBig size={10} /> {f.tag}
+        </span>
+        {f.tag1 && (
           <span className="flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-[.65rem] font-medium text-primary md:text-xs">
-            <CircleCheckBig size={10} /> {f.tag}
+            <CircleCheckBig size={10} /> {f.tag1}
           </span>
-          {f.tag1 && (
-            <span className="flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-[.65rem] font-medium text-primary md:text-xs">
-              <CircleCheckBig size={10} /> {f.tag1}
-            </span>
-          )}
-        </div>
-      ) : (
-        <div className="mt-auto flex w-fit items-center gap-3 pt-6">
-          <div className="flex -space-x-2">
-            {[agent1, agent2, agent3].map((src, i) => (
-              <img
-                key={i}
-                src={src}
-                alt=""
-                className="h-7 w-7 rounded-full border-2 border-background object-cover"
-              />
-            ))}
-          </div>
-          <Star className="h-4 w-4 fill-current text-yellow-500" />
-          <span className="text-[.65rem] font-medium text-muted-foreground md:text-sm">
-            VERIFIED AGENTS
-          </span>
-        </div>
-      )}
-    </div>
-  );
-}
-
-function AgentCard({ agent }: { agent: (typeof agents)[0] }) {
-  return (
-    <div className="overflow-hidden rounded-2xl bg-background">
-      <img src={agent.img} alt={agent.name} className="h-80 w-full object-cover" loading="lazy" />
-      <div className="sm:p-5 p-3 bg-[#FAFAFA]">
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-1.5">
-            <h4 className="font-bold">{agent.name}</h4>
-            <BadgeCheck fill="#28A745" className="h-5 w-5" color="#fff" />
-          </div>
-          <div className="text-right">
-            <p className="text-[8px] sm:text-[10px] text-muted-foreground">Starting from</p>
-            <p className="text-[.6rem] sm:text-xs font-bold text-primary">{agent.price}</p>
-          </div>
-        </div>
-        <div className="mt-1 flex items-center gap-1.5 text-sm text-muted-foreground">
-          <Star className="sm:h-3.5 sm:w-3.5 h-2.5 w-2.5 fill-yellow-400 text-yellow-400" />
-          <span className="font-medium text-[.6rem] sm:text-xs md:text-sm text-foreground">
-            {agent.rating}
-          </span>
-          <span className="text-[.6rem]">•</span>
-          <span className="text-[.6rem] sm:text-xs md:text-sm">{agent.cases} successful cases</span>
-        </div>
-        <div className="mt-3 flex flex-wrap gap-1.5">
-          {agent.tags.map((tag) => (
-            <span key={tag} className="rounded bg-[#F3F3F4] px-2.5 py-0.5 text-[.7rem] sm:text-xs">
-              {tag}
-            </span>
-          ))}
-        </div>
-        <p className="mt-3 text-[.7rem] text-start sm:text-sm text-muted-foreground bg-white p-2 rounded">
-          {agent.desc}
-        </p>
-        <div className="mt-2 flex flex-wrap gap-3 text-xs text-muted-foreground">
-          {[
-            { Icon: ShieldCheck, text: "Escrow Protected" },
-            { Icon: FileCheck, text: "NDPA Complaint" },
-            { Icon: FileCheck, text: "Verified Documents" },
-          ].map((i, idx) => (
-            <span
-              key={idx}
-              className="flex items-center text-[.35rem] bg-[#F7F7F7] rouded-full sm:text-xs gap-1 p-1"
-            >
-              <i.Icon className="h-2 w-2" /> {i.text}
-            </span>
-          ))}
-        </div>
+        )}
       </div>
     </div>
   );

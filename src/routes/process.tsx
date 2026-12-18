@@ -28,20 +28,20 @@ const steps = [
   {
     icon: Lock,
     title: "Secure Your Service",
-    tag: "Escrow Protected",
-    desc: "Pay your agent's service fee securely through escrow. Funds are released only after agreed service milestones have been completed and verified.",
+    tag: "Milestone-Based Split Payments",
+    desc: "Agree on the service scope, professional fee and milestones first. You then fund each milestone, including VGA's 7.5% platform commission, and the corresponding payment is processed once that milestone has been completed, verified and approved.",
   },
   {
     icon: Activity,
     title: "Track Your Journey",
     tag: "Full Transparency",
-    desc: "Stay informed with real-time updates on your application progress, submitted documents, completed milestones, and agent activities-all in one secure dashboard.",
+    desc: "Stay informed with real-time updates on your application progress, submitted documents, completed milestones, and agent activities, all in one secure dashboard.",
   },
   {
     icon: ShieldCheck,
     title: "Travel With Confidence",
     tag: "Protection First",
-    desc: "Our verification and risk monitoring systems help identify suspicious activity, promoting a safer and more transparent experience for both travelers and agents.",
+    desc: "Our verification and risk monitoring systems help identify suspicious activity, promoting a safer and more transparent experience for both travellers and agents.",
   },
   {
     icon: Plane,
@@ -52,8 +52,8 @@ const steps = [
 ];
 
 const trustBadges = [
-  { icon: CircleCheckBig, text: "100% Verified Agents" },
-  { icon: Lock, text: "Escrow Protected" },
+  { icon: CircleCheckBig, text: "Verification Before Listing" },
+  { icon: Lock, text: "Milestone-Based Split Payments" },
   { icon: ShieldCheck, text: "Continuously Monitored" },
 ];
 
@@ -68,8 +68,9 @@ function ProcessPage() {
             A Safer Visa Journey, <span className="italic-serif text-primary">Step By Step.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-balance text-sm text-muted-foreground md:text-base">
-            At our core, we do one thing exceptionally well: connect travelers with visa agents
-            we've personally vetted and verified, then keep every step of that engagement protected.
+            At our core, we do one thing: connect travellers with independent visa professionals
+            who have completed our verification process, then keep every step of that engagement
+            transparent.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
@@ -95,9 +96,9 @@ function ProcessPage() {
               <span className="italic-serif text-primary">Trusted and Verified</span> Agents.
             </h2>
             <p className="mt-3 text-sm text-center leading-relaxed text-muted-foreground md:text-base">
-              Our role is simple: match every traveler with a visa professional we've personally
-              verified, then protect that relationship from first contact to final approval. Every
-              stage below exists to keep you safe.
+              Our role is simple: connect travellers with verified independent visa
+              professionals and support the engagement from first contact through every agreed
+              milestone. We do not issue visas, process applications or guarantee approvals.
             </p>
           </div>
 
@@ -144,8 +145,8 @@ function ProcessPage() {
         <div className="mx-auto max-w-3xl px-6 text-center">
           <h2 className="text-3xl font-extrabold md:text-4xl">Ready to Start Safely?</h2>
           <p className="mt-3 max-w-4xl text-white/70">
-            Download on Google Play to access verified visa professionals, secure escrow protection,
-            and transparent application tracking.
+            Download on Google Play to access verified visa professionals, milestone-based split
+            payments, and transparent application tracking.
           </p>
           <a
             href={GOOGLE_PLAY_URL}

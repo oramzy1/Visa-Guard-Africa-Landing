@@ -36,7 +36,7 @@ export const Route = createFileRoute("/waitlist")({
       {
         name: "description",
         content:
-          "Be among the first travelers and verified agents to access a safer, more transparent visa platform.",
+          "Be among the first travellers and verified agents to access a safer, more transparent visa platform.",
       },
     ],
   }),
@@ -416,9 +416,9 @@ function WaitlistPage() {
                 <br />
                 Join The <span className="italic-serif text-primary">Waitlist.</span>
               </h1>
-              <p className="text-sm md:text-sm mt-4 max-w-md text-muted-foreground capitalize text">
-                Be among the first travelers and agents to access a safer, more transparent visa
-                platform built to protect Africans from scams and Insecure Tractions
+              <p className="text-sm md:text-sm mt-4 max-w-md text-muted-foreground">
+                Be among the first travellers and agents to access a safer, more transparent visa
+                platform built to protect Africans from scams and insecure transactions.
               </p>
             </div>
 
@@ -432,8 +432,8 @@ function WaitlistPage() {
                 },
                 {
                   icon: Lock,
-                  label: "Escrow-Protected Payments",
-                  desc: "Funds are held securely until milestones complete.",
+                  label: "Milestone-Based Split Payments",
+                  desc: "Payments follow the service milestones you agree with your professional.",
                 },
                 {
                   icon: Fingerprint,
@@ -458,7 +458,6 @@ function WaitlistPage() {
               ))}
             </div>
 
-            {/* Social proof */}
             <WaitListPromo />
           </div>
 
@@ -666,7 +665,7 @@ function WaitlistPage() {
                   when we launch. Watch your inbox.
                 </p>
                 <div className="mt-6 flex flex-wrap justify-center gap-2">
-                  {["Verified", "Escrow-Protected", "NDPA Compliant"].map((tag) => (
+                  {["Verified", "Milestone-Based Payments", "NDPA Compliant"].map((tag) => (
                     <span
                       key={tag}
                       className="flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary"

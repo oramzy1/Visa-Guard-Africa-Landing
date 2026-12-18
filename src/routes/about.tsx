@@ -9,7 +9,6 @@ import {
   FileCheck,
   Activity,
   Users,
-  Star,
   Download,
   CircleCheckBig,
   ChevronLeft,
@@ -19,9 +18,6 @@ import worldMap from "@/assets/worldMap.png";
 import sidedisplay from "@/assets/sidedisplay.png";
 import planefront from "@/assets/plane-front.jpg";
 import founder1 from "@/assets/Founder1.png";
-import agent1 from "@/assets/agent-1.jpg";
-import agent2 from "@/assets/agent-2.jpg";
-import agent3 from "@/assets/agent-3.jpg";
 import WaitListPromo from "@/components/WaitListPromo";
 import Pill from "@/components/Pill";
 
@@ -29,11 +25,11 @@ export const Route = createFileRoute("/about")({
   component: AboutPage,
   head: () => ({
     meta: [
-      { title: "About - VGA Technologies ltd" },
+      { title: "About - Visa Guard Africa Technologies Limited" },
       {
         name: "description",
         content:
-          "Built from real experience. Designed to protect millions of African travelers from visa scams.",
+          "Built from real experience. Designed to protect millions of African travellers from visa scams.",
       },
     ],
   }),
@@ -49,20 +45,20 @@ const trustFeatures = [
   {
     icon: ShieldCheck,
     title: "Scam Detection",
-    desc: "Every feature is designed to improve transparency, accountability and traveler safety.",
-    tag: "Real-Time Tracking",
+    desc: "Every feature is designed to improve transparency, accountability and traveller safety.",
+    tag: "Safety First",
   },
   {
     icon: Lock,
-    title: "Secure Transaction",
+    title: "Secure Transactions",
     desc: "All payments and sensitive information are securely processed and protected.",
     tag: "Verified Payment Gateway",
   },
   {
     icon: Wallet,
-    title: "Escrow Protection",
-    desc: "Payments remain protected until agreed milestones are completed.",
-    tag: "Escrow Backed",
+    title: "Milestone-Based Split Payments",
+    desc: "Payments follow the service milestones agreed between travellers and independent professionals.",
+    tag: "Agreed Service Milestones",
   },
   {
     icon: FileCheck,
@@ -72,7 +68,7 @@ const trustFeatures = [
   },
   {
     icon: Activity,
-    title: "Real Time Tracking",
+    title: "Real-Time Tracking",
     desc: "Track visa progress, milestones and updates directly within the app.",
     tag: "Live Status",
   },
@@ -163,14 +159,14 @@ function AboutPage() {
       <section className="bg-white md:bg-hero-cream">
         <div className="mx-auto grid max-w-7xl items-center text-center sm:text-start gap-10 px-6 py-18 md:grid-cols-2">
           <div className="spce-y-3 sm:space-y-5">
-            <Pill text="About VGA Technologies ltd." />
+            <Pill text="About Visa Guard Africa Technologies Limited" />
             <h1 className="text-3xl text-balance tracking-tight mt-2 mb-2 sm:text-3xl font-bold leading-tight md:text-5xl">
               Built From <span className="italic-serif text-primary">Real Experience</span>
               <br className="md:flex hidden" /> Designed to Protect{" "}
               <span className="italic-serif text-primary">Millions</span>
             </h1>
             <p className="text-muted-foreground mt-2 text-[.7rem] sm:text-xs md:text-sm">
-              VGA Technologies ltd was created to help Africans avoid visa and relocation scams
+              Visa Guard Africa Technologies Limited was created to help Africans avoid visa and relocation scams
               through trust, transparency, and technology-driven protection.
             </p>
             <WaitListPromo />
@@ -203,13 +199,13 @@ function AboutPage() {
       {/* Vision */}
       <section className="pb-5 sm:pb-16">
         <div className="mx-auto max-w-7xl mt-5 text-center sm:text-start px-6">
-          <Pill text="The Vision of VGA Technologies ltd." />
+          <Pill text="The Vision of Visa Guard Africa Technologies Limited" />
           <h2 className="sm:mt-3 leading-tight max-w-2xl text-balance tracking-tight text-3xl sm:text-3xl font-bold md:text-4xl">
             Building Africa's <span className="italic-serif text-primary">Travel Protection</span>{" "}
             Ecosystem
           </h2>
           <p className="mt-2 text-[.7rem] sm:text-xs md:text-sm max-w-2xl text-muted-foreground">
-            Today, VGA Technologies ltd is building a secure ecosystem designed to protect travelers
+            Today, Visa Guard Africa is building a secure ecosystem designed to protect travellers
             while helping verified professionals build trust and credibility. The platform combines
             technology, verification, secure payments and transparent communication to create a
             safer visa and relocation experience across Africa.
@@ -248,7 +244,7 @@ function AboutPage() {
                           key={f.title}
                           className="relative flex h-full min-h-54 flex-col rounded-2xl border border-border bg-background p-6 text-start shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-primary/10 hover:shadow-md"
                         >
-                          <TrustCard f={f} agent1={agent1} agent2={agent2} agent3={agent3} />
+                          <TrustCard f={f} />
                         </div>
                       ))}
                     </div>
@@ -304,33 +300,32 @@ function AboutPage() {
       <section className="bg-accent/40 py-5 md:py-16">
         <div className="mx-auto grid max-w-7xl text-center sm:text-start items-center gap-10 px-6 md:grid-cols-[1fr_280px]">
           <div>
-            <Pill text="The Mission of VGA Technologies ltd." />
+            <Pill text="The Mission of Visa Guard Africa Technologies Limited" />
             <h2 className="mt-3 text-2xl text-balance tracking-tight sm:text-3xl font-bold md:text-4xl">
               "More Than Technology"
             </h2>
             <p className="mt-3 sm:mt-4 text-sm text-balance leading-relaxed sm:text-sm text-muted-foreground">
-              Every year, countless travelers fall victim to fraudulent visa agents, fake travel
+              Every year, countless travellers fall victim to fraudulent visa agents, fake travel
               offers, and misleading immigration services. These scams often result in financial
-              loss, emotional distress, delayed opportunities, and broken dreams. VGA Technologies
-              ltd was created to help address these challenges by introducing a technology-driven
+              loss, emotional distress, delayed opportunities, and broken dreams. Visa Guard Africa Technologies Limited was created to help address these challenges by introducing a technology-driven
               ecosystem built on trust, verification, and accountability. Rather than replacing
-              licensed travel professionals, VGA Technologies ltd serves as the trusted bridge
-              between travelers and verified visa agents. We carefully verify agents before they can
-              offer services on the platform, giving travelers greater confidence when choosing who
-              to work with. Our secure escrow system protects agent service fees, ensuring payments
-              are released only after agreed milestones have been completed and verified, while
+              licensed travel professionals, Visa Guard Africa serves as the trusted bridge
+              between travellers and verified visa agents. We carefully verify agents before they can
+              offer services on the platform, giving travellers greater confidence when choosing who
+              to work with. Our milestone-based payment administration means travellers and
+              professionals agree on the scope, fee and milestones first, and each payment is
+              processed once the relevant milestone has been completed, verified and approved, while
               official government visa fees continue to be paid directly through authorized embassy
               or immigration portals. Through real-time application tracking, secure in-app
               communication, verified embassy and airline resources, identity verification, fraud
-              risk monitoring, and transparent service workflows, we help travelers stay informed
+              risk monitoring, and transparent service workflows, we help travellers stay informed
               and protected throughout every stage of their visa journey. Our vision extends beyond
               helping people apply for visas. We are building a trusted travel protection ecosystem
               that promotes integrity, strengthens confidence in genuine travel professionals, and
               creates safer opportunities for Africans pursuing education, employment, business,
-              tourism, and family reunification around the world. At VGA Technologies ltd, we
-              believe every traveler deserves access to verified guidance, secure processes, and the
+              tourism, and family reunification around the world. At Visa Guard Africa, we
+              believe every traveller deserves access to verified guidance, secure processes, and the
               confidence to pursue international opportunities without fear of fraud. Because
-              protecting journeys begins with building trust-before every payment, every
               protecting journeys begins with building trust before every payment, every
               application, and every new destination.
             </p>
@@ -338,7 +333,7 @@ function AboutPage() {
           <div className="relative overflow-hidden rounded-xl">
             <img
               src={sidedisplay}
-              alt="VGA Technologies ltd Mission"
+              alt="Visa Guard Africa Mission"
               className="h-90 w-full object-cover"
               loading="lazy"
             />
@@ -382,7 +377,7 @@ function AboutPage() {
                   Turning Pain Into Purpose
                 </h2>
                 <p className="mt-4 text-sm sm:text-base leading-relaxed text-primary-foreground/85">
-                  <strong>VGA Technologies ltd</strong> was founded by <strong>Chukwudi Eze</strong>{" "}
+                  <strong>Visa Guard Africa Technologies Limited</strong> was founded by <strong>Chukwudi Eze</strong>{" "}
                   after personally experiencing the devastating impact of visa and relocation scams.
                   Like many Africans pursuing opportunities abroad, he trusted the wrong people,
                   lost money, faced betrayal, and endured moments of uncertainty that could have
@@ -390,10 +385,48 @@ function AboutPage() {
                   to build a solution to protect others from the same pain. Through embassies,
                   immigration authorities and law enforcement organizations, he discovered a major
                   gap in the African travel industry - the absence of a trusted, technology-driven
-                  system focused on transparency, accountability, and traveler protection. That
-                  realization became the foundation of VGA Technologies ltd.
+                  system focused on transparency, accountability, and traveller protection. That
+                  realization became the foundation of Visa Guard Africa.
                 </p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Company information */}
+      <section className="pb-8 sm:pb-16">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 className="text-2xl font-bold tracking-tight text-center sm:text-start md:text-3xl">
+            Company <span className="italic-serif text-primary">Information</span>
+          </h2>
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
+            <div className="rounded-2xl border border-border bg-background p-6">
+              <h3 className="font-bold">Who We Are</h3>
+              <p className="mt-3 text-sm text-muted-foreground">
+                Visa Guard Africa is operated by{" "}
+                <strong className="text-foreground">Visa Guard Africa Technologies Limited</strong>,
+                based in Lagos, Nigeria.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-border bg-background p-6">
+              <h3 className="font-bold">What We Do</h3>
+              <p className="mt-3 text-sm text-muted-foreground">
+                We connect travellers with verified independent visa professionals. We do not issue
+                visas, process visa applications or guarantee visa approvals.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-border bg-background p-6">
+              <h3 className="font-bold">Contact Us</h3>
+              <p className="mt-3 text-sm text-muted-foreground">
+                <a href="mailto:support@visaguardafrica.com" className="hover:text-primary">
+                  support@visaguardafrica.com
+                </a>
+                <br />
+                <a href="tel:+2349015663101" className="hover:text-primary">
+                  +234 901 566 3101
+                </a>
+              </p>
             </div>
           </div>
         </div>
@@ -406,7 +439,7 @@ function AboutPage() {
             Start Your Visa Journey Safely Today.
           </h2>
           <p className="mt-3 text-[.7rem] sm:text-xs md:text-sm text-white/70 capitalize">
-            Find verified visa professionals, process your applications with greater confidence, and
+            Find verified visa professionals, manage your applications with greater confidence, and
             protect yourself from visa scams through a secure and transparent application journey.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -430,17 +463,7 @@ function AboutPage() {
   );
 }
 
-function TrustCard({
-  f,
-  agent1,
-  agent2,
-  agent3,
-}: {
-  f: (typeof trustFeatures)[0];
-  agent1: string;
-  agent2: string;
-  agent3: string;
-}) {
+function TrustCard({ f }: { f: (typeof trustFeatures)[0] }) {
   return (
     <div className="flex h-full flex-col">
       <div className="grid h-10 w-10 place-items-center rounded-lg bg-primary/90 text-white">
@@ -449,30 +472,11 @@ function TrustCard({
       <h3 className="mt-4 text-lg font-bold">{f.title}</h3>
       <p className="mt-1.5 text-sm text-muted-foreground">{f.desc}</p>
 
-      {f.tag ? (
-        <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
-          <span className="flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-[.65rem] font-medium text-primary md:text-xs">
-            <CircleCheckBig size={10} /> {f.tag}
-          </span>
-        </div>
-      ) : (
-        <div className="mt-auto flex w-fit items-center gap-3 pt-6">
-          <div className="flex -space-x-2">
-            {[agent1, agent2, agent3].map((src, i) => (
-              <img
-                key={i}
-                src={src}
-                alt=""
-                className="h-7 w-7 rounded-full border-2 border-background object-cover"
-              />
-            ))}
-          </div>
-          <Star className="h-4 w-4 fill-current text-yellow-500" />
-          <span className="text-[.65rem] font-medium text-muted-foreground md:text-sm">
-            VERIFIED AGENTS
-          </span>
-        </div>
-      )}
+      <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
+        <span className="flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-[.65rem] font-medium text-primary md:text-xs">
+          <CircleCheckBig size={10} /> {f.tag}
+        </span>
+      </div>
     </div>
   );
 }

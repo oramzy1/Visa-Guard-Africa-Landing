@@ -8,7 +8,7 @@ const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/process", label: "Our Process" },
-  { to: "/waitlist", label: "Waitlists" },
+  { to: "/waitlist", label: "Waitlist" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
@@ -20,7 +20,7 @@ export function Header() {
     <header className="fixed top-0 z-40 w-full bg-brand-cream/85 backdrop-blur border-b border-border/40">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
         <Logo />
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-5 whitespace-nowrap md:flex lg:gap-8">
           {links.map((l) => (
             <Link
               key={l.to}
@@ -32,7 +32,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <div className="hidden md:block">
+        <div className="hidden shrink-0 whitespace-nowrap md:block">
           <Link
           to={'/waitlist'}
             className="rounded-md bg-primary px-6 py-3 text-sm font-semibold tracking-tight text-primary-foreground transition hover:bg-primary/90"

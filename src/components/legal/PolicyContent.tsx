@@ -38,3 +38,35 @@ export function NumberedStep({ index, children }: { index: number; children: Rea
     </div>
   );
 }
+
+export function AmountTable({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-lg border border-border">
+      <table className="w-full text-left text-xs sm:text-sm">
+        <thead className="bg-accent/50 text-foreground">
+          <tr>
+            {head.map((h) => (
+              <th key={h} className="px-3 py-2.5 font-semibold">
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-border text-muted-foreground">
+          {rows.map(([label, ...amounts]) => (
+            <tr key={label}>
+              <th scope="row" className="px-3 py-2.5 font-normal">
+                {label}
+              </th>
+              {amounts.map((amount, i) => (
+                <td key={i} className="whitespace-nowrap px-3 py-2.5 font-medium text-foreground">
+                  {amount}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}

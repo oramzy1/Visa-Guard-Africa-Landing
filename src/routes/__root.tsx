@@ -73,16 +73,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "VGA Technologies ltd. - Verify Before You Pay" },
+      { title: "Visa Guard Africa Technologies Limited - Verify Before You Pay" },
       {
         name: "description",
         content:
-          "Connect with verified visa professionals across Africa. VGA Technologies ltd provides secure escrow payments, transparent tracking, trusted embassy links, and scam protection.",
+          "Connect with verified visa professionals across Africa. Visa Guard Africa supports milestone-based split payments, transparent tracking, trusted embassy links, and scam protection.",
       },
-      { property: "og:title", content: "VGA Technologies ltd." },
+      { property: "og:title", content: "Visa Guard Africa Technologies Limited" },
       {
         property: "og:description",
-        content: "Verified agents. Secure escrow. Transparent visa journey.",
+        content: "Verified agents. Milestone-based split payments. Transparent visa journey.",
       },
       { property: "og:type", content: "website" },
         {

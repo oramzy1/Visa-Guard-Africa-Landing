@@ -1,4 +1,4 @@
-import { Download, X, Star } from "lucide-react";
+import { Download, X } from "lucide-react";
 
 const GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.visaguardafrica.app";
 
@@ -43,20 +43,9 @@ export function DownloadAppDialog({
             Continue In App
           </h3>
           <p className="mx-auto mt-2.5 max-w-xs text-xs leading-relaxed text-muted-foreground sm:text-sm">
-            Download VGA Technologies app to securely connect with verified agents and manage your visa
+            Download the Visa Guard Africa app to securely connect with verified agents and manage your visa
             journey safely.
           </p>
-
-          <div className="mt-4 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-            <div className="flex items-center gap-0.5 text-yellow-500">
-              {Array(5)
-                .fill(null)
-                .map((_, i) => (
-                  <Star key={i} className="h-3 w-3 fill-current" />
-                ))}
-            </div>
-            <span>Trusted by 1,000+ travelers</span>
-          </div>
 
           <div className="mt-6 flex flex-col gap-2.5">
             <a
